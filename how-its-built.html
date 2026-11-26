@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How this site is built</title>
+<meta name="description" content="Build notes for the Krishna Prasath portfolio: a static multi-page site generated from resume data.">
+<link rel="canonical" href="https://krishnaprasath2006.github.io/how-its-built.html">
+<meta name="theme-color" content="#eef2f4">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="How this site is built">
+<meta property="og:description" content="Build notes for the Krishna Prasath portfolio: a static multi-page site generated from resume data.">
+<meta property="og:url" content="https://krishnaprasath2006.github.io/how-its-built.html">
+<meta property="og:site_name" content="Krishna Prasath P — Portfolio">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="text/plain" href="/llms.txt">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="/index.html" aria-label="Krishna Prasath, home">KP<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" aria-label="Main"><a href="/index.html">Home</a><a href="/about.html">About</a><a href="/skills.html">Skills</a><a href="/projects.html">Projects</a><a href="/certifications.html">Certifications</a><a href="/contact.html">Contact</a></nav>
+    <a class="head-cta" href="/contact.html">Work with me</a>
+  </div>
+</header>
+<main id="main"><div class="wrap page-head">
+    <p class="label">Build notes</p>
+    <h1 class="display">How this site is built</h1>
+    <p class="lede">A plain explanation of what makes this portfolio load and how the content is kept consistent.</p>
+  </div>
+<div class="wrap content prose">
+  <p>This is a static multi-page site. Every page is generated from one resume data file by <code>build.js</code>, so the same name, contact details, skills and projects appear everywhere.</p>
+  <p>There is no framework runtime, no tracker and no server. The “ask the portfolio” panel matches a question against the resume text in the browser and shows the matching section — it does not call an external model.</p>
+  <p>Styling uses one stylesheet and one small script. Type is Bricolage Grotesque for headings, IBM Plex Sans for reading and IBM Plex Mono only for the question field and small data labels.</p>
+</div></main>
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <p><strong>Krishna Prasath P</strong><br>AI Engineer | Python Developer | Generative AI &amp; RAG</p>
+    <p><a href="mailto:krishnaprasath2230l@gmail.com">krishnaprasath2230l@gmail.com</a><br><a href="https://www.linkedin.com/in/krishnaprasath26">LinkedIn</a> · <a href="https://github.com/krishnaprasath2006">GitHub</a></p>
+    <p>Anaimalai, Tamil Nadu<br>AI Engineer | Full-Time | India</p>
+  </div>
+</footer>
+</body>
+</html>
