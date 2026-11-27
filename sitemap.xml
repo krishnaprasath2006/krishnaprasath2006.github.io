@@ -1,14 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://krishnaprasath2006.github.io/</loc></url>
-  <url><loc>https://krishnaprasath2006.github.io/index.html</loc></url>
-  <url><loc>https://krishnaprasath2006.github.io/about.html</loc></url>
-  <url><loc>https://krishnaprasath2006.github.io/skills.html</loc></url>
-  <url><loc>https://krishnaprasath2006.github.io/projects.html</loc></url>
-  <url><loc>https://krishnaprasath2006.github.io/certifications.html</loc></url>
-  <url><loc>https://krishnaprasath2006.github.io/contact.html</loc></url>
-  <url><loc>https://krishnaprasath2006.github.io/how-its-built.html</loc></url>
-  <url><loc>https://krishnaprasath2006.github.io/projects/shop-nova.html</loc></url>
-  <url><loc>https://krishnaprasath2006.github.io/projects/jarvis.html</loc></url>
-  <url><loc>https://krishnaprasath2006.github.io/projects/misttea.html</loc></url>
+  <url><loc>https://krishnaprasath2006.github.io/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://krishnaprasath2006.github.io/about</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://krishnaprasath2006.github.io/skills</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://krishnaprasath2006.github.io/how-its-built</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://krishnaprasath2006.github.io/portfolio-design-tips</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://krishnaprasath2006.github.io/projects/shop-nova</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://krishnaprasath2006.github.io/projects/jarvis</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://krishnaprasath2006.github.io/projects/misttea-cafe</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://krishnaprasath2006.github.io/projects/rag-pipeline</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://krishnaprasath2006.github.io/projects/langchain-lab</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://krishnaprasath2006.github.io/projects/api-integrations</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://krishnaprasath2006.github.io/projects/data-visualization</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://krishnaprasath2006.github.io/projects/model-evaluation</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://krishnaprasath2006.github.io/projects/application-testing</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
